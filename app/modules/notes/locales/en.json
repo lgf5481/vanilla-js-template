@@ -1,0 +1,22 @@
+{
+  "notes": {
+    "title": "Notes",
+    "subtitle": "Capture ideas and organize them with tags.",
+    "add": "New note",
+    "searchPlaceholder": "Search notes…",
+    "allTags": "All tags",
+    "empty": "No notes yet. Create your first one.",
+    "emptyFiltered": "No notes match the current filter.",
+    "edit": "Edit note",
+    "titlePlaceholder": "Title",
+    "contentPlaceholder": "Content…",
+    "tagsPlaceholder": "Tags (comma separated)",
+    "tagsHint": "Separate multiple tags with commas; they are created automatically.",
+    "delete": "Delete",
+    "deleteConfirm": "Delete this note? This cannot be undone.",
+    "save": "Save",
+    "saved": "Saved",
+    "deleted": "Deleted",
+    "errorTitle": "Title is required"
+  }
+}

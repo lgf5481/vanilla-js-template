@@ -1,0 +1,38 @@
+{
+  "common": {
+    "appName": "Nova",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "add": "Add",
+    "edit": "Edit",
+    "logout": "Sign out",
+    "logoutConfirm": "Are you sure you want to sign out?",
+    "empty": "Nothing here yet",
+    "emptyHint": "No content yet. Use the button below to get started.",
+    "loading": "Loading…",
+    "saved": "Saved",
+    "deleted": "Deleted",
+    "theme": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    }
+  },
+  "auth": {
+    "setupTitle": "Set admin password",
+    "setupDesc": "This is your first visit. Set an admin password (at least 8 characters) to protect your data.",
+    "loginTitle": "Welcome back",
+    "loginDesc": "Enter your admin password to continue.",
+    "password": "Admin password",
+    "confirmPassword": "Confirm password",
+    "setupSubmit": "Set password & enter",
+    "loginSubmit": "Enter",
+    "errorRequired": "Password is required",
+    "errorTooShort": "Password must be at least 8 characters",
+    "errorMismatch": "Passwords do not match",
+    "errorUnknown": "Something went wrong, please try again",
+    "success": "Verified"
+  }
+}

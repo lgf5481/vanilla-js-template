@@ -1,0 +1,20 @@
+{
+  "name": "nova",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency modular app: Web Components + isomorphic Request/Response backend",
+  "dependencies": {},
+  "devDependencies": {},
+  "scripts": {
+    "dev": "node --disable-warning=ExperimentalWarning scripts/dev-server.js",
+    "db:migrate": "node --disable-warning=ExperimentalWarning scripts/db-migrate.js",
+    "db:seed": "node --disable-warning=ExperimentalWarning scripts/db-seed.js",
+    "lint": "node scripts/lint.js",
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "i18n:check": "node scripts/i18n-check.js",
+    "deps:check": "node scripts/deps-check.js",
+    "build": "node scripts/build.js",
+    "build:budget": "node scripts/bundle-budget-check.js"
+  }
+}

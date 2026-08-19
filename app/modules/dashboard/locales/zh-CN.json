@@ -1,0 +1,15 @@
+{
+  "dashboard": {
+    "title": "仪表盘",
+    "subtitle": "概览你的数据与最近动态。",
+    "overview": "概览",
+    "recent": "最近笔记",
+    "recentEmpty": "还没有笔记，去创建第一篇吧。",
+    "goNotes": "去写笔记",
+    "stats": {
+      "notes": "笔记",
+      "storage": "存储占用",
+      "tags": "标签"
+    }
+  }
+}

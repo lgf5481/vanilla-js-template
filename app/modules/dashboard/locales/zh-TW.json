@@ -1,0 +1,15 @@
+{
+  "dashboard": {
+    "title": "儀表板",
+    "subtitle": "概覽你的資料與最近動態。",
+    "overview": "概覽",
+    "recent": "最近筆記",
+    "recentEmpty": "還沒有筆記，去建立第一篇吧。",
+    "goNotes": "去寫筆記",
+    "stats": {
+      "notes": "筆記",
+      "storage": "儲存空間",
+      "tags": "標籤"
+    }
+  }
+}

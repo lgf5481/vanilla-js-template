@@ -1,0 +1,15 @@
+{
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "An overview of your data and recent activity.",
+    "overview": "Overview",
+    "recent": "Recent notes",
+    "recentEmpty": "No notes yet. Create your first one.",
+    "goNotes": "Write a note",
+    "stats": {
+      "notes": "Notes",
+      "storage": "Storage",
+      "tags": "Tags"
+    }
+  }
+}

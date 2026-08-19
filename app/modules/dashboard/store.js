@@ -1,0 +1,11 @@
+/**
+ * dashboard 模块私有 store（不与其他模块共享）。
+ */
+import { createStore } from '../../core/store.js';
+
+export const dashboardStore = createStore({
+  stats: null,
+  loading: false,
+  error: null,
+  tab: 'overview',
+});

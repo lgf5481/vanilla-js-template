@@ -1,0 +1,38 @@
+{
+  "common": {
+    "appName": "Nova",
+    "save": "儲存",
+    "cancel": "取消",
+    "confirm": "確認",
+    "delete": "刪除",
+    "add": "新增",
+    "edit": "編輯",
+    "logout": "登出",
+    "logoutConfirm": "確定要登出嗎？",
+    "empty": "暫無資料",
+    "emptyHint": "還沒有內容，點擊下方按鈕開始。",
+    "loading": "載入中…",
+    "saved": "已儲存",
+    "deleted": "已刪除",
+    "theme": {
+      "system": "系統",
+      "light": "淺色",
+      "dark": "深色"
+    }
+  },
+  "auth": {
+    "setupTitle": "設定管理密碼",
+    "setupDesc": "首次使用請設定一組管理密碼（至少 8 位），用於保護所有資料。",
+    "loginTitle": "歡迎回來",
+    "loginDesc": "請輸入管理密碼以繼續。",
+    "password": "管理密碼",
+    "confirmPassword": "確認密碼",
+    "setupSubmit": "設定並進入",
+    "loginSubmit": "進入",
+    "errorRequired": "請輸入密碼",
+    "errorTooShort": "密碼至少需要 8 位",
+    "errorMismatch": "兩次輸入的密碼不一致",
+    "errorUnknown": "操作失敗，請重試",
+    "success": "驗證通過"
+  }
+}

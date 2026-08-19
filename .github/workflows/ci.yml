@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: deps:check（零第三方依赖）
+        run: node scripts/deps-check.js
+
+      - name: lint（禁用模式 + 语法检查）
+        run: node scripts/lint.js
+
+      - name: test（node:test）
+        run: node --disable-warning=ExperimentalWarning --test
+
+      - name: i18n:check（三语言 key 一致）
+        run: node scripts/i18n-check.js
+
+      - name: build:budget（体积预算）
+        run: node scripts/bundle-budget-check.js

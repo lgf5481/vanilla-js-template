@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "title": "設定",
+    "subtitle": "管理個人資料、顯示偏好與安全選項。",
+    "profile": {
+      "title": "個人資料",
+      "desc": "管理你的姓名與信箱",
+      "name": "姓名",
+      "email": "信箱",
+      "encrypted": "資料會加密儲存，僅你可讀。",
+      "saved": "資料已儲存",
+      "errorName": "姓名不能為空"
+    },
+    "display": {
+      "title": "顯示偏好",
+      "desc": "主題與介面語言",
+      "theme": "主題",
+      "language": "語言",
+      "saved": "偏好已儲存",
+      "lang": {
+        "zh-CN": "简体中文",
+        "zh-TW": "繁體中文",
+        "en": "English"
+      }
+    },
+    "security": {
+      "title": "安全",
+      "desc": "登入工作階段時長",
+      "session": "預設工作階段時長",
+      "hint": "登入後權杖的有效期；選擇\"直到下次開啟瀏覽器\"則關閉瀏覽器即失效。",
+      "hours": "小時",
+      "days": "天",
+      "untilBrowser": "直到下次開啟瀏覽器",
+      "saved": "工作階段時長已儲存"
+    }
+  }
+}

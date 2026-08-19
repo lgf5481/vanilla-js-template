@@ -1,0 +1,22 @@
+{
+  "notes": {
+    "title": "笔记",
+    "subtitle": "记录想法，按标签整理。",
+    "add": "新建笔记",
+    "searchPlaceholder": "搜索笔记…",
+    "allTags": "全部标签",
+    "empty": "还没有笔记，创建第一篇吧。",
+    "emptyFiltered": "没有符合筛选条件的笔记。",
+    "edit": "编辑笔记",
+    "titlePlaceholder": "标题",
+    "contentPlaceholder": "正文内容…",
+    "tagsPlaceholder": "标签（逗号分隔）",
+    "tagsHint": "多个标签用逗号分隔，保存后自动创建。",
+    "delete": "删除",
+    "deleteConfirm": "确定要删除这篇笔记吗？此操作不可撤销。",
+    "save": "保存",
+    "saved": "已保存",
+    "deleted": "已删除",
+    "errorTitle": "标题不能为空"
+  }
+}
